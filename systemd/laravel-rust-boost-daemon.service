@@ -1,0 +1,16 @@
+[Unit]
+Description=Laravel Rust Boost continuous upstream docs & skills sync daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+UMask=0077
+Environment=RUST_BACKTRACE=1
+Environment=LARAVEL_RUST_BOOST_POLL_SECS=1800
+ExecStart=%h/.local/bin/laravel-rust-boost daemon
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

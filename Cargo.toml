@@ -1,0 +1,31 @@
+[package]
+name = "laravel-rust-boost"
+version = "0.1.0"
+edition = "2024"
+description = "Modular Rust MCP server and continuous upstream sync daemon for Laravel for Rust (Boost parity)"
+license = "MIT"
+repository = "https://github.com/SamIsAlive/laravel-rust-boost"
+keywords = ["laravel", "rust", "mcp", "laravel-rust", "ai"]
+categories = ["development-tools", "command-line-utilities"]
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive"] }
+ctrlc = "3.4"
+flate2 = "1.0"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tar = "0.4"
+thiserror = "2.0"
+toml = "0.8"
+ureq = { version = "2.12", default-features = false, features = ["tls", "json"] }
+
+[dev-dependencies]
+tempfile = "3.14"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

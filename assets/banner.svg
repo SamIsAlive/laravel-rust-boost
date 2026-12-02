@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="laravel-rust-boost hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glowRed" cx="22%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#FF2D20" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#FF2D20" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FF2D20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRust" cx="82%" cy="25%" r="38%">
+      <stop offset="0%" stop-color="#F74C00" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#F74C00" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F74C00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2D20"/>
+      <stop offset="50%" stop-color="#F74C00"/>
+      <stop offset="100%" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="emblemFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2D20"/>
+      <stop offset="100%" stop-color="#F74C00"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#dots)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#glowRed)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#glowRust)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top subtle accent bar -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)" opacity="0.9"/>
+
+  <!-- Left geometric emblem: Laravel cube + Rust gear fusion -->
+  <g transform="translate(88, 90)">
+    <rect x="0" y="0" width="152" height="152" rx="30" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="8" y="8" width="136" height="136" rx="24" fill="url(#emblemFill)" fill-opacity="0.10" stroke="url(#emblemFill)" stroke-opacity="0.35" stroke-width="1.2"/>
+    <!-- Minimalist isometric bolt / cube mark -->
+    <g transform="translate(30, 26)">
+      <!-- Outer hexagon -->
+      <polygon points="46,4 86,27 86,73 46,96 6,73 6,27" fill="none" stroke="url(#emblemFill)" stroke-width="5.5" stroke-linejoin="round"/>
+      <!-- Inner cube seams -->
+      <polyline points="6,27 46,50 86,27" fill="none" stroke="#FF2D20" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="46" y1="50" x2="46" y2="96" stroke="#F74C00" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Center spark / boost bolt -->
+      <polygon points="49,22 33,52 46,52 43,78 60,46 47,46" fill="#e6edf3"/>
+    </g>
+  </g>
+
+  <!-- Main Title & Tagline -->
+  <g transform="translate(278, 92)">
+    <!-- Eyebrow pill -->
+    <rect x="0" y="0" width="286" height="28" rx="14" fill="#1f2937" fill-opacity="0.7" stroke="#F74C00" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#3fb950"/>
+    <text x="29" y="18.5" fill="#ffb870" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">MCP SERVER · 24/7 SYNC DAEMON</text>
+
+    <!-- Title -->
+    <text x="0" y="84" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5">laravel-rust-boost</text>
+
+    <!-- Subtitle -->
+    <text x="2" y="122" fill="#9da7b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Boost-parity MCP server, offline SQLite FTS5 docs &amp; compiler diagnostics for Laravel for Rust.</text>
+
+    <!-- Metric chips -->
+    <g transform="translate(0, 148)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="142" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="16" y="21.5" fill="#e6edf3">⚡ 2.7 MB RAM</text>
+
+      <rect x="154" y="0" width="186" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="170" y="21.5" fill="#e6edf3">📚 1,316 FTS5 Chunks</text>
+
+      <rect x="352" y="0" width="156" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="368" y="21.5" fill="#e6edf3">🛠 13 MCP Tools</text>
+
+      <rect x="520" y="0" width="236" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="536" y="21.5" fill="#e6edf3">🐧 Linux · 🍎 macOS · 🪟 Win</text>
+    </g>
+  </g>
+</svg>
