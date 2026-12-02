@@ -4,10 +4,10 @@
 use crate::constants::{
     CODEX_DOCS_MIRROR_SUBDIR, CODEX_SKILLS_SUBDIR, DATA_DOCS_SUBDIR, DATA_INDEX_DB_FILE,
     DATA_SKILLS_SUBDIR, DATA_STATE_FILE, DEFAULT_CLAUDE_SUBDIR, DEFAULT_CODEX_SUBDIR,
-    DEFAULT_DATA_SUBDIR, DEFAULT_MAX_BACKOFF_SECS, DEFAULT_POLL_INTERVAL_SECS, ENV_CLAUDE_HOME,
-    ENV_CODEX_HOME, ENV_DATA_DIR, ENV_DEBUG, ENV_GITHUB_TOKEN, ENV_MAX_BACKOFF_SECS,
-    ENV_MIRROR_TARGET, ENV_POLL_INTERVAL_SECS, ENV_PROJECT_ROOT, ENV_RUNTIME_MODE,
-    ENV_UPSTREAM_BRANCH, MIN_POLL_INTERVAL_SECS, UPSTREAM_DEFAULT_BRANCH,
+    DEFAULT_MAX_BACKOFF_SECS, DEFAULT_POLL_INTERVAL_SECS, ENV_CLAUDE_HOME, ENV_CODEX_HOME,
+    ENV_DATA_DIR, ENV_DEBUG, ENV_GITHUB_TOKEN, ENV_MAX_BACKOFF_SECS, ENV_MIRROR_TARGET,
+    ENV_POLL_INTERVAL_SECS, ENV_PROJECT_ROOT, ENV_RUNTIME_MODE, ENV_UPSTREAM_BRANCH,
+    MIN_POLL_INTERVAL_SECS, UPSTREAM_DEFAULT_BRANCH,
 };
 use crate::error::{BoostError, BoostResult};
 use serde::{Deserialize, Serialize};
@@ -210,15 +210,15 @@ fn default_data_dir(home_dir: &Path) -> PathBuf {
         if let Some(local_app_data) = env::var_os("LOCALAPPDATA").filter(|v| !v.is_empty()) {
             return PathBuf::from(local_app_data).join("laravel-rust-boost");
         }
-        return home_dir
+        home_dir
             .join("AppData")
             .join("Local")
-            .join("laravel-rust-boost");
+            .join("laravel-rust-boost")
     }
 
     #[cfg(not(target_os = "windows"))]
     {
-        home_dir.join(DEFAULT_DATA_SUBDIR)
+        home_dir.join(crate::constants::DEFAULT_DATA_SUBDIR)
     }
 }
 
