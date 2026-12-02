@@ -23,7 +23,7 @@ pub const CRATES_IO_API_BASE: &str = "https://crates.io/api/v1/crates";
 pub const HTTP_USER_AGENT: &str =
     "laravel-rust-boost/0.1 (+https://github.com/laravel/rust-framework)";
 
-/// Environment variable keys (documented in PROJECT_SPEC.md & README.md).
+/// Environment variable keys (documented in README.md).
 pub const ENV_DATA_DIR: &str = "LARAVEL_RUST_BOOST_DATA_DIR";
 pub const ENV_CODEX_HOME: &str = "CODEX_HOME";
 pub const ENV_CLAUDE_HOME: &str = "CLAUDE_HOME";

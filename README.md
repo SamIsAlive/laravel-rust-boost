@@ -203,7 +203,6 @@ Per-project `.env.mcp` overrides: `MCP_SERVICE`, `MCP_COMPOSE_FILE`, `MCP_WORKDI
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — Full module map and dataflow
 - [MAINTENANCE.md](MAINTENANCE.md) — Guide for adding tools, tracking `1.x`, and live MCP smoke tests
-- [PROJECT_SPEC.md](PROJECT_SPEC.md) — Contracts, configuration keys, and limits
 
 > *Disclaimer: `laravel-rust-boost` is an unofficial community project inspired by [Laravel Boost](https://github.com/laravel/boost) and built for [Laravel for Rust](https://github.com/laravel/rust). Not affiliated with or endorsed by Laravel LLC.*
 
